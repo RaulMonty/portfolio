@@ -45,7 +45,7 @@ const Tecnologias: React.FC = () => {
   const LENGUAJES: TechItem[] = [
     {
       Icono: SiJavascript,
-      etiqueta: "JavaScript",
+      etiqueta: "JavaScript (ES6+)",
       ring: "ring-[#f0db4f]",
       bg: "bg-[#fdfbed] text-[#f0db4f]",
     },
@@ -184,7 +184,7 @@ const Tecnologias: React.FC = () => {
     },
     {
       Icono: SiJavascript,
-      etiqueta: "JavaScript",
+      etiqueta: "JavaScript (ES6+)",
       ring: "ring-[#f0db4f]",
       bg: "bg-[#fdfbed] text-[#f0db4f]",
     }

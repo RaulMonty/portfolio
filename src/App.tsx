@@ -68,7 +68,7 @@ export default function App() {
     },
     {
       Icono: SiJavascript,
-      etiqueta: "Javascript",
+      etiqueta: "Javascript (ES6+)",
       color: "text-[#f0db4f]",
       bg: "bg-[#211e0b]",
       border: "border-[#73671d]",

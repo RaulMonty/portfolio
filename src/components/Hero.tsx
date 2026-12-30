@@ -73,7 +73,7 @@ const Hero: React.FC = () => {
     },
     {
       Icono: SiJavascript,
-      label: "Javascript",
+      label: "Javascript (ES6+)",
       wrapperClassName:
         "absolute left-[0%] top-1/2 -translate-y-1/2 sm:left-[2%] lg:left-[1%]",
       bubbleClassName: "animate-float-medium [animation-delay:3s]",
