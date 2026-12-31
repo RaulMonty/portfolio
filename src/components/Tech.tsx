@@ -11,6 +11,7 @@ import {
   SiEslint,
   SiPrettier,
 } from "react-icons/si";
+import { BsFiletypeScss } from "react-icons/bs";
 import { FaCss3Alt } from "react-icons/fa";
 import { DiCssTricks } from "react-icons/di";
 import {
@@ -58,7 +59,7 @@ const Tecnologias: React.FC = () => {
     },
     {
       Icono: FaCss3Alt,
-      etiqueta: "CSS3 / SASS",
+      etiqueta: "CSS3",
       ring: "ring-[#379ad5]",
       bg: "bg-[#ebf5fb] text-[#379ad5]",
     },
@@ -107,6 +108,12 @@ const Tecnologias: React.FC = () => {
   ];
 
   const HERRAMIENTAS: TechItem[] = [
+    {
+      Icono: BsFiletypeScss,
+      etiqueta: "Sass (Dart Sass/SCSS)",
+      ring: "ring-[#d9f1ff]",
+      bg: "bg-[#f4fbff] text-[#8DD6F9]",
+    },
     {
       Icono: DiCssTricks,
       etiqueta: "Metodología BEM",
