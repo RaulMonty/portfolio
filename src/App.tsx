@@ -61,7 +61,7 @@ export default function App() {
     },
     {
       Icono: FaCss3Alt,
-      etiqueta: "CSS3",
+      etiqueta: "CSS3/SASS",
       color: "text-[#379ad5]",
       bg: "bg-[#08151d]",
       border: "border-[#1d5373]",

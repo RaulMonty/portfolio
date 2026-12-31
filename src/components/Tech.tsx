@@ -57,7 +57,7 @@ const Tecnologias: React.FC = () => {
     },
     {
       Icono: FaCss3Alt,
-      etiqueta: "CSS3",
+      etiqueta: "CSS3/SASS",
       ring: "ring-[#379ad5]",
       bg: "bg-[#ebf5fb] text-[#379ad5]",
     },
@@ -160,7 +160,7 @@ const Tecnologias: React.FC = () => {
     },
     {
       Icono: FaCss3Alt,
-      etiqueta: "CSS3",
+      etiqueta: "CSS3/SASS",
       ring: "ring-[#379ad5]",
       bg: "bg-[#ebf5fb] text-[#379ad5]",
     },
