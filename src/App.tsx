@@ -217,7 +217,7 @@ export default function App() {
                       </p>
 
                       <p>
-                        Desarrollo interfaces web modernas, con especial atención a la claridad del código, las buenas prácticas y la mantenibilidad. Además, cuento con experiencia en React y en otras tecnologías como Node.js, Spring Boot, Vue.js, MySQL y Git.
+                        Desarrollo interfaces web modernas, con especial atención a la claridad del código, las buenas prácticas y la mantenibilidad. Además, cuento con conocimientos avanzados en algunos frameworks como Angular o React, y en otras tecnologías como MySQL y Git.
                       </p>
                     </div>
                   </div>

@@ -14,11 +14,13 @@ import {
 import { BsFiletypeScss } from "react-icons/bs";
 import { FaCss3Alt } from "react-icons/fa";
 import { DiCssTricks } from "react-icons/di";
+import { FaComments } from "react-icons/fa6";
 import {
   TbSeo,
   TbBrandAdobePhotoshop,
   TbBrandAdobeIllustrator,
-  TbBrandAdobeIndesign
+  TbBrandAdobeIndesign,
+  TbEmpathize
 } from "react-icons/tb";
 import { MdDesignServices } from "react-icons/md";
 import {
@@ -124,8 +126,8 @@ const Tecnologias: React.FC = () => {
     {
       Icono: TbSeo,
       etiqueta: "SEO técnico",
-      ring: "ring-[#391d73]",
-      bg: "bg-[#100722] text-[#7431fa]",
+      ring: "ring-[#d5f0d1]",
+      bg: "bg-[#f6fff6] text-[#339933]",
     },
     {
       Icono: SiGit,
@@ -471,13 +473,25 @@ const Tecnologias: React.FC = () => {
         <CategoryPanel
           icon={<HeartHandshake className="w-5 h-5" />}
           title="Soft Skills"
-          description="Habilidades que aplico en proyectos reales para trabajar mejor en equipo, organizar el desarrollo y aportar soluciones de calidad."
+          description="Habilidades personales, no técnicas, que aplico en proyectos reales para trabajar mejor en equipo, organizar el desarrollo y aportar soluciones de calidad."
           items={[
             {
               Icono: ClipboardList,
               etiqueta: "Organización",
               ring: "ring-[#d9e9ff]",
               bg: "bg-[#f4f9ff] text-[#3178C6]",
+            },
+            {
+              Icono: FaComments,
+              etiqueta: "Comunicación",
+              ring: "ring-[#cdebd6]",
+              bg: "bg-[#f4fff6] text-[#239120]",
+            },
+            {
+              Icono: TbEmpathize,
+              etiqueta: "Empatía",
+              ring: "ring-[#cfe8f0]",
+              bg: "bg-[#f4fbff] text-[#00758F]",
             },
             {
               Icono: UsersRound,
