@@ -25,7 +25,7 @@ import {
 import {
   TbBrandAdobePhotoshop,
   TbBrandAdobeIllustrator,
-  TbBrandAdobeIndesign
+  TbSeo
 } from "react-icons/tb";
 import type { IconType } from "react-icons";
 
@@ -74,6 +74,13 @@ export default function App() {
       border: "border-[#73671d]",
     },
     {
+      Icono: TbSeo,
+      etiqueta: "SEO técnico",
+      color: "text-[#E749A0]",
+      bg: "bg-[#171b0e]",
+      border: "border-[#384019]",
+    },
+    {
       Icono: SiBootstrap,
       etiqueta: "Bootstrap",
       color: "text-[#7431fa]",
@@ -114,13 +121,6 @@ export default function App() {
       color: "text-[#FFA500]",
       bg: "bg-[#231700]",
       border: "border-[#73551d]",
-    },
-    {
-      Icono: TbBrandAdobeIndesign,
-      etiqueta: "Adobe Indesign",
-      color: "text-[#E749A0]",
-      bg: "bg-[#200a16]",
-      border: "border-[#731d4c]",
     },
     {
       Icono: SiGit,
