@@ -49,7 +49,7 @@ const Hero: React.FC = () => {
     },
     {
       Icono: FaCss3Alt,
-      label: "CSS3/SASS",
+      label: "CSS3 / SASS",
       wrapperClassName:
         "absolute right-[8%] top-[12%] sm:right-[10%] sm:top-[13%] lg:right-[9%] lg:top-[12%]",
       bubbleClassName: "animate-float-medium [animation-delay:.6s]",
