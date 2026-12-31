@@ -406,7 +406,7 @@ const Tecnologias: React.FC = () => {
             <div className="absolute left-[28%] bottom-[8%] sm:left-[20%] sm:bottom-[8%]">
               <TechPill item={DESTACADAS[6]} radarMobile />
             </div>
-            <div className="absolute right-[22%] bottom-[8%] sm:right-[24%] sm:bottom-[8%]">
+            <div className="absolute right-[22%] bottom-[8%] sm:right-[18%] sm:bottom-[8%]">
               <TechPill item={DESTACADAS[7]} radarMobile />
             </div>
           </div>
