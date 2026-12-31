@@ -12,6 +12,7 @@ import {
   SiPrettier,
 } from "react-icons/si";
 import { FaCss3Alt } from "react-icons/fa";
+import { DiCssTricks } from "react-icons/di";
 import {
   TbBrandAdobePhotoshop,
   TbBrandAdobeIllustrator,
@@ -106,6 +107,12 @@ const Tecnologias: React.FC = () => {
   ];
 
   const HERRAMIENTAS: TechItem[] = [
+    {
+      Icono: DiCssTricks,
+      etiqueta: "Metodología BEM",
+      ring: "ring-[#e2f6bf]",
+      bg: "bg-[#f7ffea] text-[#85EA2D]",
+    },
     {
       Icono: SiGit,
       etiqueta: "Git",
