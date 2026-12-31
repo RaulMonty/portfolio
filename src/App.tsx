@@ -76,7 +76,7 @@ export default function App() {
     {
       Icono: TbSeo,
       etiqueta: "SEO técnico",
-      color: "text-[#E749A0]",
+      color: "text-[#a3e635]",
       bg: "bg-[#171b0e]",
       border: "border-[#384019]",
     },

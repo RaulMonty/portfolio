@@ -15,6 +15,7 @@ import { BsFiletypeScss } from "react-icons/bs";
 import { FaCss3Alt } from "react-icons/fa";
 import { DiCssTricks } from "react-icons/di";
 import {
+  TbSeo,
   TbBrandAdobePhotoshop,
   TbBrandAdobeIllustrator,
   TbBrandAdobeIndesign
@@ -33,7 +34,7 @@ import {
   Puzzle,
   ScanSearch,
   RefreshCw,
-  UserCheck,
+  UserCheck
 } from "lucide-react";
 
 type TechItem = {
@@ -119,6 +120,12 @@ const Tecnologias: React.FC = () => {
       etiqueta: "Metodología BEM",
       ring: "ring-[#e2f6bf]",
       bg: "bg-[#f7ffea] text-[#85EA2D]",
+    },
+    {
+      Icono: TbSeo,
+      etiqueta: "SEO técnico",
+      ring: "ring-[#391d73]",
+      bg: "bg-[#100722] text-[#7431fa]",
     },
     {
       Icono: SiGit,
