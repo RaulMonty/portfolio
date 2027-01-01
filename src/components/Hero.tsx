@@ -67,7 +67,7 @@ const Hero: React.FC = () => {
       wrapperClassName:
         "absolute right-[8%] bottom-[12%] sm:right-[10%] sm:bottom-[13%] lg:right-[9%] lg:bottom-[12%]",
       bubbleClassName: "animate-float-medium [animation-delay:.6s]",
-      color: "text-[#379ad5]",
+      color: "text-[#27a9df]",
     },
     {
       Icono: SiGit,
@@ -91,7 +91,7 @@ const Hero: React.FC = () => {
       wrapperClassName:
         "absolute left-[8%] bottom-[12%] sm:left-[11%] sm:bottom-[15%] lg:left-[10%] lg:bottom-[14%]",
       bubbleClassName: "animate-float-slow [animation-delay:0s]",
-      color: "text-[#e54d26]",
+      color: "text-[#a3e635]",
     },
   ];
 
