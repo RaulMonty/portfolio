@@ -38,7 +38,7 @@ import {
   SiTypescript,
   SiJavascript,
   SiHtml5,
-  SiCss3,
+  SiCss,
 } from "react-icons/si";
 
 import { TbBrandCSharp } from "react-icons/tb";
@@ -248,12 +248,12 @@ export const PROJECT_BADGE_MAP: Record<string, TechBadgeCfg> = {
     bg: "bg-[#fff5f1] text-[#E34F26]",
   },
   CSS: {
-    Icono: SiCss3,
+    Icono: SiCss,
     ring: "ring-[#dcecff]",
     bg: "bg-[#f6fbff] text-[#1572B6]",
   },
   CSS3: {
-    Icono: SiCss3,
+    Icono: SiCss,
     ring: "ring-[#dcecff]",
     bg: "bg-[#f6fbff] text-[#1572B6]",
   },
