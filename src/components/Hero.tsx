@@ -13,13 +13,11 @@ import {
   SiJavascript,
   SiGit
 } from "react-icons/si";
-import {
-  FaCss3Alt
-} from "react-icons/fa";
-import {
-  BiLogoAdobe
-} from "react-icons/bi";
+import { FaCss3Alt } from "react-icons/fa";
+import { BiLogoAdobe } from "react-icons/bi";
+import { GrGenai } from "react-icons/gr";
 import type { IconType } from "react-icons";
+import { TbSeo } from "react-icons/tb";
 
 type FloatingTech = {
   Icono: IconType;
@@ -64,6 +62,14 @@ const Hero: React.FC = () => {
       color: "text-[#eb0f00]",
     },
     {
+      Icono: GrGenai,
+      label: "IA",
+      wrapperClassName:
+        "absolute right-[8%] top-[73%] sm:right-[10%] sm:top-[13%] lg:right-[9%] lg:top-[12%]",
+      bubbleClassName: "animate-float-medium [animation-delay:.6s]",
+      color: "text-[#379ad5]",
+    },
+    {
       Icono: SiGit,
       label: "Git y GitHub",
       wrapperClassName:
@@ -78,6 +84,14 @@ const Hero: React.FC = () => {
         "absolute left-[0%] top-1/2 -translate-y-1/2 sm:left-[2%] lg:left-[1%]",
       bubbleClassName: "animate-float-medium [animation-delay:3s]",
       color: "text-[#f0db4f]",
+    },
+    {
+      Icono: TbSeo,
+      label: "SEO",
+      wrapperClassName:
+        "absolute left-[8%] top-[73%] sm:left-[11%] sm:top-[15%] lg:left-[10%] lg:top-[14%]",
+      bubbleClassName: "animate-float-slow [animation-delay:0s]",
+      color: "text-[#e54d26]",
     },
   ];
 
