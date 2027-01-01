@@ -65,7 +65,7 @@ const Hero: React.FC = () => {
       Icono: GrGenai,
       label: "IA",
       wrapperClassName:
-        "absolute right-[8%] top-[73%] sm:right-[10%] sm:top-[13%] lg:right-[9%] lg:top-[12%]",
+        "absolute right-[8%] bottom-[12%] sm:right-[10%] sm:bottom-[13%] lg:right-[9%] lg:bottom-[12%]",
       bubbleClassName: "animate-float-medium [animation-delay:.6s]",
       color: "text-[#379ad5]",
     },
@@ -89,7 +89,7 @@ const Hero: React.FC = () => {
       Icono: TbSeo,
       label: "SEO",
       wrapperClassName:
-        "absolute left-[8%] top-[73%] sm:left-[11%] sm:top-[15%] lg:left-[10%] lg:top-[14%]",
+        "absolute left-[8%] bottom-[12%] sm:left-[11%] sm:bottom-[15%] lg:left-[10%] lg:bottom-[14%]",
       bubbleClassName: "animate-float-slow [animation-delay:0s]",
       color: "text-[#e54d26]",
     },
